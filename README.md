@@ -1,5 +1,9 @@
 # verdadecu: Datos de la Comisión de la Verdad de Ecuador
 
+[![R-CMD-check](https://github.com/Demografiando/verdadecu/actions/workflows/check-standard.yaml/badge.svg)](https://github.com/Demografiando/verdadecu/actions/workflows/check-standard.yaml)
+[![test-coverage](https://github.com/Demografiando/verdadecu/actions/workflows/test-coverage.yaml/badge.svg)](https://github.com/Demografiando/verdadecu/actions/workflows/test-coverage.yaml)
+[![](https://cranlogs.r-pkg.org/badges/grand-total/verdadecu)](https://CRAN.R-project.org/package=verdadecu)
+
 ## Descripción
 
 El paquete `verdadecu` proporciona acceso a los datos recabados por la Comisión de la Verdad de Ecuador. Permite extraer información sistematizada para el análisis de derechos humanos en Ecuador.
@@ -126,6 +130,30 @@ El paquete contiene los siguientes datasets:
 - Los caracteres no-ASCII son esenciales para la representación precisa de los datos originales
 
 Los warnings sobre caracteres no-ASCII durante la instalación o verificación del paquete son **normales y esperados**.
+
+## Testing
+
+El paquete incluye un conjunto completo de pruebas para garantizar la integridad y consistencia de los datos:
+
+```r
+# Ejecutar todas las pruebas
+library(testthat)
+test_package("verdadecu")
+
+# Ejecutar pruebas específicas
+test_file("tests/testthat/test-data-integrity.R")
+test_file("tests/testthat/test-data-validation.R")
+test_file("tests/testthat/test-data-consistency.R")
+test_file("tests/testthat/test-examples.R")
+```
+
+Las pruebas verifican:
+
+- **Integridad de datos**: Todos los datasets se cargan correctamente
+- **Estructura de datos**: Columnas esperadas y tipos de datos
+- **Validación de datos**: Rangos de años, valores no negativos, categorías válidas
+- **Consistencia**: Relaciones entre datasets, totales razonables
+- **Ejemplos**: Todos los ejemplos de la documentación funcionan correctamente
 
 ## Documentación
 
