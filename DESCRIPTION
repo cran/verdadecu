@@ -1,7 +1,7 @@
 Package: verdadecu
 Type: Package
 Title: Data from the Ecuador Truth Commission
-Version: 1.0.0
+Version: 1.0.1
 Author: Adriana Robles [aut] (ORCID: <https://orcid.org/0000-0001-7202-6523>),
   Javier Borja [aut, cre]
 Authors@R: c(
@@ -25,6 +25,6 @@ Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
 VignetteBuilder: knitr
 RoxygenNote: 7.3.2
 NeedsCompilation: no
-Packaged: 2025-09-18 16:03:35 UTC; javier
+Packaged: 2026-05-19 16:04:45 UTC; javier
 Repository: CRAN
-Date/Publication: 2025-09-18 16:20:02 UTC
+Date/Publication: 2026-05-19 21:30:09 UTC

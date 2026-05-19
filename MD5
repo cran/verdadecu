@@ -1,6 +1,6 @@
-4afaf5c40adb6a0bb78be0206f12fd71 *DESCRIPTION
+8a0653ebf4be8d053aa9f8f9d8671488 *DESCRIPTION
 dc21c19f0d6968ee25d441b2cf46017d *NAMESPACE
-d163d7e4ff7c82fdaa45014a9e1421bb *NEWS.md
+f5b83d5cf9c7d359e6fdaf0f75f1097a *NEWS.md
 91f8fbe54bc3a19b134bad37150b53e5 *R/hechos_anio.R
 7bf934607a0945eb29990d66b9755839 *R/hechos_sexo.R
 3e102fd9e1622261fc8f1bbe0646e544 *R/hechos_victimas_anio.R
@@ -36,10 +36,10 @@ b539a3e0335023c051841721bcd9b57d *data/victimas_nacionalidad.rda
 60b8aaff5357ea49ec0ec69b3a51f226 *data/victimas_presidente.rda
 94058f3fffb0cdbe73db79e178ffcf04 *data/victimas_provincia.rda
 066b67b9c62736c58222482469a70552 *data/victimas_sexo.rda
-d57def999f8b104ad5ab7472467584f1 *inst/CITATION
+357b2ec253c4d7c7257a3620cf443623 *inst/CITATION
 ab0bbc0a5a8ed5e694ed3453915ad517 *inst/doc/verdadecu.R
-0e020099e2148317491cfe9500146141 *inst/doc/verdadecu.Rmd
-125a365ef7c50cbdc7d8af35714e8a8a *inst/doc/verdadecu.html
+b83f2a945768f8a182e83f7278cdd285 *inst/doc/verdadecu.Rmd
+a0602bee94352957d1ee3be6d89440c0 *inst/doc/verdadecu.html
 cedc95a26cd659756110bfa6f6bc835e *inst/examples/verdadecu_examples.R
 da1f5fa1165149b2139f9daf1f4a9db4 *man/hechos_anio.Rd
 5e96fdbfaae2ad2062503c1ecc57ac9c *man/hechos_sexo.Rd
@@ -63,4 +63,4 @@ cf083dcad2d08e5054d8327930a7a8a5 *tests/testthat/test-data-consistency.R
 8936d658c0a108d5f2c95a564d7cfa19 *tests/testthat/test-data-integrity.R
 64eef85936a8952e1cdd4b5c709b94a0 *tests/testthat/test-data-validation.R
 7d1ae6c4b3dd7b45fc3bff829e00dbd7 *tests/testthat/test-examples.R
-0e020099e2148317491cfe9500146141 *vignettes/verdadecu.Rmd
+b83f2a945768f8a182e83f7278cdd285 *vignettes/verdadecu.Rmd

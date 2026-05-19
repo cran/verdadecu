@@ -1,3 +1,7 @@
+# verdadecu 1.0.1
+
+- Declared Spanish as the vignette document language (`lang="es"`) following CRAN feedback.
+
 # verdadecu 1.0.0
 
 ## Major Release - JOSS Submission Ready
